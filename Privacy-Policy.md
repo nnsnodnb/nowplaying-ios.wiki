@@ -1,24 +1,3 @@
-While App Privacy Policy Generator is completely FREE, it takes money to keep it running and updated. If you are able to, then consider contributing by:
-
-[Sponsoring me on Github 👨🏻‍💻](https://github.com/sponsors/nisrulz)
-[Buying me a cup of ☕](https://ko-fi.com/nisrulz)
-If you are unable to contribute with funds, consider sharing it with your friends:[ Bluesky,](https://bsky.app/intent/compose?text=%F0%9F%93%9D%20App%20Privacy%20Policy%20Generator%3A%20A%20free%20web-app%20to%20generate%20a%20generic%20privacy%20policy%20for%20your%20Android%2FiOS%2FKaiOS%20%F0%9F%93%B1%20apps%20%F0%9F%9A%80.%0A%0A%F0%9F%91%A8%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB%20Built%20by%20%40nisrulz.com%20%0A%0A%E2%9C%85%20Web%20App%3A%20https%3A%2F%2Fapp-privacy-policy-generator.nisrulz.com%20%0A%0A%E2%9C%85%20Checkout%20Reviews%3A%20https%3A%2F%2Fgithub.com%2Fnisrulz%2Fapp-privacy-policy-generator%2Fissues%2F65%20%0A%0A%23appg%20%23free%20%23app%20%23privacy%20%23policy%20%23generator)[ Linkedin,](https://www.linkedin.com/shareArticle?mini=true&url=https://app-privacy-policy-generator.nisrulz.com/)[ Facebook,](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fapp-privacy-policy-generator.nisrulz.com%2F)[ Reddit](https://reddit.com/submit?url=https://app-privacy-policy-generator.nisrulz.com/&title=%F0%9F%93%9D%20App%20Privacy%20Policy%20Generator)
-
-...or adding a review/comment in the project's[ GuestBook 🤗](https://app-privacy-policy-generator.firebaseapp.com/reviews.html)
-
-Now sit back and choose the type of document you want to generate.
-Read FAQ
-
-The accuracy of the generated privacy policy and terms & conditions on this website is not legally binding. Use at your own risk.
-
-Read the full Disclaimer here
-
-Previous
-Privacy Policy
-Terms & Conditions
-
-
-
 **Privacy Policy**
 
 This privacy policy applies to the NowPlaying app (hereby referred to as "Application") for mobile devices that was created by Yuya Oka (hereby referred to as "Service Provider") as a Freemium service. This service is intended for use "AS IS".
