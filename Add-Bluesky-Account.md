@@ -25,3 +25,5 @@ If you have not enabled two-factor authentication, we recommend setting it up to
   - You do not need to check Direct Messages
   - The app password will only be shown once at the time of creation
   - Please store it in a safe place
+
+<img width="80%" alt="Create app password" src="https://github.com/user-attachments/assets/dbe0f5bd-97a9-49b1-8275-b08473d1fe47" />
