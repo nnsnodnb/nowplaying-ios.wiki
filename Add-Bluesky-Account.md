@@ -6,9 +6,9 @@
 1. Bluesky にログイン
 2. [アプリパスワード](https://bsky.app/settings/app-passwords) へ移動
 3. アプリパスワードを作成
-  - ダイレクトメッセージは使用しないのでチェックは不要です
-  - ここで作成したアプリパスワードは作成時の1度しか表示されません
-  - 安全な場所で保管をしてください
+    - ダイレクトメッセージは使用しないのでチェックは不要です
+    - ここで作成したアプリパスワードは作成時の1度しか表示されません
+    - 安全な場所で保管をしてください
 
 <img width="80%" alt="Create app password" src="https://github.com/user-attachments/assets/dbe0f5bd-97a9-49b1-8275-b08473d1fe47" />
 
@@ -22,8 +22,8 @@ If you have not enabled two-factor authentication, we recommend setting it up to
 1. Log in to Bluesky
 2. Go to [App Passwords](https://bsky.app/settings/app-passwords)￼
 3. Create an app password
-  - You do not need to check Direct Messages
-  - The app password will only be shown once at the time of creation
-  - Please store it in a safe place
+    - You do not need to check Direct Messages
+    - The app password will only be shown once at the time of creation
+    - Please store it in a safe place
 
 <img width="80%" alt="Create app password" src="https://github.com/user-attachments/assets/dbe0f5bd-97a9-49b1-8275-b08473d1fe47" />
