@@ -1,6 +1,6 @@
 ## Blueskyアカウント追加方法
 
-この Wiki は Bluesky に2要素認証を設定しているユーザーが対象です。
+この Wiki は Bluesky に2要素認証を設定しているユーザーが対象です。  
 また、2要素認証を設定していないユーザーはあなたの Bluesky アカウントを守るため設定をすることを推奨いたします。
 
 1. Bluesky にログイン
@@ -16,7 +16,7 @@
 
 ## How to Add a Bluesky Account
 
-This wiki is intended for users who have enabled two-factor authentication on Bluesky.
+This wiki is intended for users who have enabled two-factor authentication on Bluesky.  
 If you have not enabled two-factor authentication, we recommend setting it up to help protect your Bluesky account.
 
 1. Log in to Bluesky
