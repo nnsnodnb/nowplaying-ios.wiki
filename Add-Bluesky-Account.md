@@ -1,5 +1,16 @@
 ## Blueskyアカウント追加方法
 
+### NowPlayingアプリでのログイン
+
+<img width="80%" alt="Blueskyアカウント管理" src="https://github.com/user-attachments/assets/243f4a1b-8647-4e59-8e7b-daef7b6987e5" />
+
+1. 右上の追加ボタンをタップ
+2. ハンドルとパスワードもしくはアプリパスワードを入力
+    - ハンドルは小文字・大文字を区別します
+3. 右上のログインボタンをタップ
+
+### 2要素認証を設定している方
+
 この Wiki は Bluesky に2要素認証を設定しているユーザーが対象です。  
 また、2要素認証を設定していないユーザーはあなたの Bluesky アカウントを守るため設定をすることを推奨いたします。
 
@@ -15,6 +26,17 @@
 ------
 
 ## How to Add a Bluesky Account
+
+### Login in the NowPlaying app
+
+<img width="80%" alt="Bluesky Account Management" src="https://github.com/user-attachments/assets/243f4a1b-8647-4e59-8e7b-daef7b6987e5" />
+
+1. Tap the add button in the top right
+2. Enter your handle and password or app password
+    - The handle is case-sensitive
+3. Tap the login button in the top right
+
+### For users who have enabled two-factor authentication
 
 This wiki is intended for users who have enabled two-factor authentication on Bluesky.  
 If you have not enabled two-factor authentication, we recommend setting it up to help protect your Bluesky account.
